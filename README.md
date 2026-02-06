@@ -1,4 +1,4 @@
-# 👋 Olá, eu sou [Seu Nome]
+# 👋 Olá, eu sou [Fellipe Rocha]
 
 Bem-vindo(a) ao meu perfil do GitHub!  
 Sou apaixonado por **tecnologia, desenvolvimento e inovação**, sempre buscando transformar ideias em soluções digitais de impacto.
