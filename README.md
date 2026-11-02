@@ -6,7 +6,7 @@ Sou apaixonado por **tecnologia, desenvolvimento e inovação**, sempre buscando
 ---
 
 ## 🚀 Sobre mim
-- 💻 Desenvolvedor focado em **[suas stacks principais]**
+- 💻 Desenvolvedor focado em **[Kotlin, Spring Boot]**
 - 📊 Entusiasta de **dados, automações e soluções escaláveis**
 - 🎯 Objetivo: criar ferramentas que **gerem valor real** para pessoas e negócios
 - 📚 Sempre aprendendo novas tecnologias para evoluir constantemente
@@ -29,8 +29,8 @@ Sou apaixonado por **tecnologia, desenvolvimento e inovação**, sempre buscando
 ## 📈 Estatísticas do GitHub
 <div align="center">
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&count_private=true&hide=issues,contribs)  
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=radical)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=felliperocha&show_icons=true&theme=radical&count_private=true&hide=issues,contribs)  
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=felliperocha&layout=compact&theme=radical)
 
 </div>
 
@@ -47,7 +47,7 @@ Sou apaixonado por **tecnologia, desenvolvimento e inovação**, sempre buscando
 
 ## 📫 Como me encontrar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-LINKEDIN) 
-[![Portfólio](https://img.shields.io/badge/Portfólio-%2312100E.svg?style=for-the-badge&logo=githubpages&logoColor=white)](https://SEU-SITE.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-%2312100E.svg?style=for-the-badge&logo=githubpages&logoColor=white)](https://fellipedev.com.br)
 [![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEUEMAIL@dominio.com)
 
 ---
